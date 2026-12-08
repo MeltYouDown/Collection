@@ -1,0 +1,16 @@
+# 系统 / 编辑器垃圾文件
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# 本地缓存
+.cache/
+node_modules/
+dist/
+
+# Replit 隐藏配置
+.config
